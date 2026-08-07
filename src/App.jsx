@@ -91,6 +91,31 @@ function App() {
         </header>
 
         <PdfPageOrganizerFinal onFileChange={setHasFiles} />
+
+        {/* SEO Features & Semantic Keywords Section */}
+        <section className="mt-12 pt-8 border-t border-slate-200/80 dark:border-slate-800/80">
+          <h2 className="text-lg font-bold text-slate-800 dark:text-slate-200 mb-4">
+            Free Online PDF Utilities & Document Tools
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
+            <div className="p-4 rounded-xl bg-white/70 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800/60">
+              <h3 className="font-semibold text-sm text-slate-800 dark:text-slate-200 mb-1">🔗 Merge PDFs</h3>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Combine multiple PDF files into one clean document seamlessly.</p>
+            </div>
+            <div className="p-4 rounded-xl bg-white/70 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800/60">
+              <h3 className="font-semibold text-sm text-slate-800 dark:text-slate-200 mb-1">✂️ Delete & Split</h3>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Remove unwanted pages or split files by range with bulk deletion tools.</p>
+            </div>
+            <div className="p-4 rounded-xl bg-white/70 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800/60">
+              <h3 className="font-semibold text-sm text-slate-800 dark:text-slate-200 mb-1">🔄 Rotate & Reorder</h3>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Drag and drop pages to rearrange order and adjust page orientation.</p>
+            </div>
+            <div className="p-4 rounded-xl bg-white/70 dark:bg-slate-900/60 border border-slate-200/60 dark:border-slate-800/60">
+              <h3 className="font-semibold text-sm text-slate-800 dark:text-slate-200 mb-1">🔒 100% Private</h3>
+              <p className="text-xs text-slate-500 dark:text-slate-400">Processed completely client-side in your browser. Zero server uploads.</p>
+            </div>
+          </div>
+        </section>
       </div>
     </div>
   )
