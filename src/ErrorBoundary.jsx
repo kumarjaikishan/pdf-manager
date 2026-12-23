@@ -12,7 +12,7 @@ export default class ErrorBoundary extends Component {
 
   componentDidCatch(error, info) {
     // Kept minimal on purpose — no external logging, everything here is client-side only.
-    console.error("PDF Utility crashed:", error, info);
+    console.error("PDF Studio crashed:", error, info);
   }
 
   handleReload = () => {
@@ -23,20 +23,26 @@ export default class ErrorBoundary extends Component {
   render() {
     if (this.state.hasError) {
       return (
-        <div className="min-h-screen flex items-center justify-center bg-slate-100 dark:bg-slate-950 px-4">
-          <div className="max-w-sm w-full bg-white dark:bg-slate-800 rounded-2xl shadow p-6 text-center space-y-3">
-            <p className="text-lg font-semibold text-slate-800 dark:text-slate-100">
-              Something went wrong
-            </p>
-            <p className="text-sm text-slate-500 dark:text-slate-400">
-              A file may have been too large or corrupted for this device to process. Your
-              files were never uploaded anywhere, so nothing was lost outside this tab.
-            </p>
+        <div className="min-h-screen flex items-center justify-center bg-zinc-50 dark:bg-[#0a0a0c] px-4">
+          <div className="max-w-sm w-full bg-white dark:bg-[#111114] border border-zinc-200 dark:border-zinc-800 rounded-lg p-6 space-y-4">
+            <div className="space-y-1">
+              <p className="text-[11px] font-medium uppercase tracking-wider text-rose-600 dark:text-rose-400">
+                Unexpected Error
+              </p>
+              <h1 className="text-base font-semibold tracking-tight text-zinc-900 dark:text-zinc-100">
+                PDF Studio encountered an issue
+              </h1>
+              <p className="text-sm text-zinc-500 dark:text-zinc-400 leading-relaxed pt-1">
+                A file may have been too large or corrupted for this device to process. Because
+                processing runs locally, nothing was uploaded outside this tab.
+              </p>
+            </div>
             <button
+              type="button"
               onClick={this.handleReload}
-              className="w-full bg-blue-600 hover:bg-blue-700 text-white py-2 rounded-lg transition"
+              className="w-full h-9 rounded-md bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium transition-colors duration-150 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 focus-visible:ring-offset-1 active:scale-[0.98] cursor-pointer"
             >
-              Reload
+              Reload workspace
             </button>
           </div>
         </div>
